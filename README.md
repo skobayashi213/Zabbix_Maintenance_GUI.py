@@ -1,0 +1,2 @@
+# Zabbix_Maintenance_GUI.py
+Zabbixのメンテ設定を入力支援するツール
